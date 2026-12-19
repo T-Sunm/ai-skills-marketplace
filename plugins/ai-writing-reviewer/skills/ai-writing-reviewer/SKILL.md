@@ -9,7 +9,7 @@ Xác định người đọc, thể loại, mục đích và giọng mẫu từ 
 
 ## Chọn hướng dẫn theo nhu cầu
 
-- Khi hỏi về văn AI, humanize hoặc nhịp máy móc, đọc [danh mục dấu hiệu](references/patterns.md). Với bài kể chuyện, cân nhắc nhịp có chủ ý trước khi sửa.
+- Khi rà văn AI, humanize, lời dẫn tự bình luận hoặc nhịp máy móc, đọc [danh mục dấu hiệu](references/patterns.md). Ở mọi thể loại, xét lời dẫn cả giữa bài và cuối bài. Thử lược riêng lời bình, giữ phần có chức năng định hướng, cảnh báo, thể hiện điểm nhìn hoặc giới hạn kết luận.
 - Khi câu đọc như bản dịch, xem [tiếng Việt tự nhiên](references/vietnamese-style.md).
 - Khi cần rút gọn hoặc phân biệt lặp ý với nhắc lại có ích, xem [sự dư thừa](references/redundancy.md).
 - Khi nhận xét kết quả, từ phóng đại hoặc phát biểu mơ hồ, xem [độ chính xác](references/clarity-and-precision.md).

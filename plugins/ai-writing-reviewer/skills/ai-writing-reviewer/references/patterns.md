@@ -1,85 +1,61 @@
-# Danh mục dấu hiệu văn AI (tiếng Việt)
+# Nhận diện cách diễn đạt máy móc trong tiếng Việt
 
-File này là phần cốt lõi của skill. Mỗi mục mô tả dấu hiệu, ngữ cảnh cần xét và cách chữa; một số mục có ví dụ. Người dùng có thể thêm mục mới ở cuối. Mục 1 đến 7 do người dùng tự nêu ra; chỉ áp dụng khi phù hợp thể loại và giọng tác giả.
+Đọc theo chức năng của câu trong thể loại và giọng tác giả. Các ví dụ minh họa cùng một cơ chế ở nhiều vị trí. Không dùng chúng làm danh sách cụm từ cần xóa. Một câu có thể thuộc nhiều nhóm, chỉ báo một lần theo tác động chính.
 
-Mục lục: 1 Mở bài tự bình luận · 2 Khuôn "Không phải vì Y, mà vì Z" · 3 Bình luận về đoạn mình đọc/nghĩ · 4 Câu cụt · 5 Ngắt dòng tuỳ tiện · 6 Khuôn "Cảm giác ấy là X, nhưng là Y" · 7 Dấu `;` và `-` · 8 Dấu hiệu bổ sung
+## 1. Lời dẫn tự bình luận (meta-commentary)
 
----
+Người viết báo trước rằng một ý đáng chú ý, thú vị hoặc cần ghi nhớ, rồi mới nêu ý đó. Lời bình có thể nằm ở mở bài, giữa câu, khi chuyển đoạn hoặc trong kết luận. Xem cả câu trước và sau.
 
-## 1. Mở bài tự bình luận
+Thử đọc lại khi bỏ riêng lời bình. Nếu thông tin, điểm nhìn, sắc thái, mức độ chắc chắn và mạch nối vẫn nguyên vẹn, có thể đề xuất vào thẳng ý chính. Nếu lời dẫn làm rõ đối tượng, giới hạn, trình tự hoặc lý do phải chú ý, giữ chức năng ấy. Không tự động bỏ tiếng nói cá nhân.
 
-**Trông thế nào:** Câu mở đầu không nói nội dung mà nói về việc mình sắp nói. "Cái làm mình chú ý nhất là...", "Điều đáng nói ở đây là...", "Có một điều mình muốn chia sẻ...".
+| Ngữ cảnh | Bản gốc | Cách xử lý |
+|---|---|---|
+| Báo cáo, giữa đoạn | Điều cần nhấn mạnh ở đây là chi phí vận chuyển tăng 8%. | “Chi phí vận chuyển tăng 8%.” nếu không có chủ đích nhấn mạnh. |
+| Bài nghiên cứu | Điều đáng lưu ý ở đây là kết quả này chỉ đúng với mẫu khảo sát. | “Kết quả này chỉ đúng với mẫu khảo sát.” Giữ giới hạn của nhận định. |
+| Tutorial, chuyển bước | Trước khi đi sâu hơn, chúng ta cần hiểu rằng lệnh này ghi đè tệp. | Đưa cảnh báo lên trước thao tác. “Lưu ý, lệnh này ghi đè tệp.” |
+| Bài phân tích, kết đoạn | Điều đáng suy ngẫm là doanh thu tăng nhưng lợi nhuận giảm. | “Doanh thu tăng nhưng lợi nhuận giảm.” Giữ quan hệ giữa hai chỉ số. |
+| Hồi ký | Đến giờ tôi vẫn nhớ tiếng chìa khóa của mẹ ngoài cửa. | Giữ nếu ký ức và điểm nhìn của người kể là trọng tâm. |
+| Hướng dẫn phân nhánh | Nếu đã có tài khoản, bạn có thể bỏ qua phần tiếp theo. | Giữ vì câu này giúp người đọc chọn bước. |
 
-**Vì sao đáng xem:** Nếu lặp lại trước nhiều ý, câu dẫn làm người đọc chờ lâu mới thấy nội dung. Một câu dẫn có chủ ý trong văn kể chuyện vẫn có thể hợp giọng tác giả.
+Phân biệt lời bình với việc nhắc trước thuật ngữ để nối vấn đề với định nghĩa. Không xóa câu dẫn có ích chỉ vì thuật ngữ xuất hiện lại trong hộp.
 
-**Ví dụ:** "Cái làm mình chú ý nhất là họ điền giá trị trung bình vào chỗ thiếu."
-**Chữa:** Đưa sự việc lên trước: "Họ điền giá trị trung bình vào chỗ thiếu, và cách xử lý đó làm mình chú ý."
+## 2. Dựng đối lập để tạo điểm nhấn
 
-## 2. Khuôn "Không phải vì Y. Vì Z"
+Người viết bác bỏ một giả thuyết chưa được đặt ra, rồi mới đưa thông tin chính. Có thể gặp trong câu “Không phải vì Y. Vì Z.”, câu hỏi tu từ ở đầu bài hoặc chuỗi phủ định cuối đoạn.
 
-**Trông thế nào:** Bác bỏ một lý do chưa ai đưa ra rồi đưa lý do thật. "Fact X. Không phải vì Y. Vì Z." Thường đi kèm một câu ngắn ở đầu nêu sự kiện.
+Kiểm tra xem vế bị bác bỏ có phản ánh giả thuyết đang xét, dữ kiện đã xác minh hoặc ngộ nhận người đọc cần phân biệt không. Giữ đối chiếu có thông tin. Nếu câu chỉ đẩy nhịp, nêu trực tiếp luận điểm.
 
-**Vì sao đáng xem:** Nếu giả thuyết bị bác bỏ chưa từng được nêu ra và khuôn này lặp lại, phần phủ định có thể chỉ dùng để tạo kịch tính. Giữ nó khi cả hai vế đều mang thông tin cần thiết.
+Ví dụ, “Mô hình thất bại. Không phải vì thiếu dữ liệu. Vì nhãn sai.” có thể viết “Nhãn sai khiến mô hình thất bại” nếu nguyên nhân đã được xác nhận và việc loại trừ thiếu dữ liệu không phải kết quả cần báo cáo. Không suy từ việc loại trừ một nguyên nhân rằng dữ liệu chắc chắn đầy đủ.
 
-**Ví dụ:** "Mô hình thất bại. Không phải vì thiếu dữ liệu. Vì nhãn sai."
-**Chữa:** Nói thẳng lý do, giữ thông tin đã có: "Mô hình thất bại vì nhãn sai, dù dữ liệu không thiếu." Chỉ thêm bằng chứng nếu văn bản gốc hoặc người viết cung cấp.
+## 3. Kể lại quá trình suy nghĩ thay cho nhận xét
 
-## 3. Bình luận về đoạn mình đọc, mình nghĩ
+Khác với lời báo trước ở mục 1, ở đây tác giả kể mình đã đọc, nghĩ hoặc cân nhắc bao lâu nhưng chưa nói rõ phát hiện. Có thể gặp trong nhật ký, bài phê bình, nhận xét học thuật và biên bản.
 
-**Trông thế nào:** Câu nói về việc mình đã đọc, nghĩ, dừng lại ở đoạn nào, thay vì nói đoạn đó có gì. "Đoạn làm mình nghĩ lâu là...", "Đọc đến chỗ này mình phải dừng lại...", "Phần mình đọc đi đọc lại là...".
+“Đọc đến phần lấy mẫu âm mình phải dừng lại. Họ lấy mẫu ngay trên tuyến đường đã dùng để huấn luyện.” Nếu mục đích là tóm tắt phương pháp, câu sau đã đủ. Nếu mục đích là kể lại trải nghiệm đọc, giữ phản ứng và liên hệ nó với chi tiết có sẵn. Giữ quá trình suy xét khi nó giải thích một quyết định hoặc cho biết mức độ tin cậy. Khi thiếu phát hiện, chỉ ra khoảng trống, đừng tự dựng thêm.
 
-**Vì sao lộ:** Nó trình diễn sự suy ngẫm thay vì cho thấy suy ngẫm. Người đọc nhận về một lời hứa, chưa nhận được thứ đáng suy ngẫm.
+## 4. Ngắt câu để tạo nhịp nhấn liên tục
 
-**Ví dụ:** "Đoạn mình nghĩ lâu nhất là phần học tương phản: họ lấy mẫu âm từ chính tuyến đường đã train."
-**Chữa:** Đưa nội dung đáng nghĩ lên trước: "Trong phần học tương phản, họ lấy mẫu âm từ chính tuyến đường đã train. Mình nghĩ lâu về cách chọn mẫu này." Nếu bản gốc không có chi tiết gây vướng, hỏi người viết thay vì tự đặt ra.
+“Nó chạy. Nhưng chậm. Rất chậm.” có thể rút thành “Nó chạy rất chậm.” nếu nhịp ngắt che nội dung. Xét cả chuỗi và nhịp xung quanh. Câu ngắn độc lập có thể cần thiết trong hội thoại, cảnh báo, hướng dẫn thao tác hay điểm dừng của một câu chuyện.
 
-## 4. Câu cụt ngủn
+## 5. Tách đoạn làm đứt quan hệ ý
 
-**Trông thế nào:** Chuỗi câu rất ngắn, thường 3 đến 6 chữ, đứng riêng, mỗi câu như một cú chốt. "Nó chạy. Nhưng chậm. Rất chậm."
+Xem mỗi lần xuống dòng có đánh dấu đổi góc nhìn, luận điểm, người nói hay bước thực hiện không. Nối lại nếu tách đoạn khiến điều kiện xa kết quả hoặc ví dụ mất liên hệ với nhận xét. Giữ nhịp đặc thù của thơ, bài đăng, danh sách và chỉ dẫn từng bước. Phân biệt ngắt đoạn thật với xuống dòng do trình bày.
 
-**Vì sao đáng xem:** Một chuỗi câu ngắn có thể tạo nhịp kịch tính theo khuôn. Xem nhịp đó có hợp giọng tác giả và mục đích đoạn văn không; số câu ngắn tự nó không đủ để kết luận.
+## 6. Diễn đạt lại mà chưa làm rõ thêm
 
-**Chữa:** Gộp một số câu cụt vào câu mang nội dung, giữ lại một câu ngắn thật sự cần nhấn. Đừng gộp hết thành câu dài cùng độ dài, vì đó là kiểu đều khác.
+“Cảm giác ấy là X, nhưng là Y”, “nói chính xác hơn” và “nói cách khác” đều có thể mở đầu một lần diễn giải lại. So sánh hai vế trước khi góp ý. Vế sau có thu hẹp phạm vi, giải thích từ khó, bổ sung sắc thái hay chuyển ý trừu tượng thành thao tác cụ thể không?
 
-## 5. Ngắt dòng tuỳ tiện, thiếu mạch
+“Cô ấy thấy nhẹ nhõm, một sự nhẹ nhõm rất đặc biệt.” Nếu thiếu chi tiết và chủ đích nhấn, giữ “Cô ấy thấy nhẹ nhõm.” Ngược lại, giữ “Thời gian chờ giảm một nửa, từ 8 giây xuống 4 giây” khi số liệu giúp người đọc hiểu mức thay đổi.
 
-**Trông thế nào:** Xuống dòng hoặc tách đoạn không theo ý, mà theo nhịp trình diễn: mỗi một hai câu là một đoạn, hoặc dòng ngắt đột ngột giữa lập luận. Người đọc cảm thấy văn bị cắt vụn, không chảy liên tục.
+## 7. Dùng dấu câu thay cho quan hệ giữa các ý
 
-**Vì sao đáng xem:** Nếu nhiều chỗ ngắt không theo chuyển ý, lập luận có thể bị cắt vụn. Bài đăng mạng xã hội hoặc thơ có thể ngắt dòng vì nhịp; xét thể loại trước khi sửa.
+Xét dấu chấm phẩy, gạch ngang, ngoặc chen và chuỗi dấu ngắt theo chức năng. Nếu nhiều mệnh đề bị nối khiến người đọc khó phân biệt nguyên nhân, điều kiện và kết quả, thử tách câu. Chỉ thêm từ nối có căn cứ. Giữ dấu trong trích dẫn, mã, đường dẫn, thuật ngữ, lời thoại và chỗ ngắt có chủ đích.
 
-**Chữa:** Hỏi ở mỗi chỗ ngắt: ý có thật sự đổi không. Nếu không, nối lại thành một đoạn có mạch. Dùng từ nối thật (vì thế, nhưng, nên) khi quan hệ giữa các câu là có thật.
+## 8. Các dấu hiệu phụ thuộc ngữ cảnh
 
-## 6. Khuôn "Cảm giác ấy là X, nhưng là Y"
+- Nhịp đều ở nhiều đoạn, bộ ba cân xứng hoặc câu kết theo một khuôn đáng xem khi làm phẳng ý. Giữ cấu trúc song song có ích cho so sánh và thao tác.
+- Với câu chốt như “Suy cho cùng…” hay “Và đó chính là…”, xem câu có trả lời câu hỏi ban đầu hay chỉ thêm một lời bình chung chung.
+- Với “ấn tượng”, “then chốt” và các từ nhấn mạnh, phân biệt cảm nhận cá nhân với khẳng định có thể kiểm chứng. Nếu vượt bằng chứng, xem [độ chính xác](clarity-and-precision.md) ngay cả khi chỉ có một lần.
+- Nếu “dường như” hoặc “có thể” xuất hiện dày, kiểm tra độ chắc chắn từng ý. Giữ mọi giới hạn mà việc lược bỏ sẽ biến giả thuyết thành kết luận.
 
-**Trông thế nào:** Gọi tên một cảm giác rồi sửa lại ngay bằng một cảm giác "tinh tế hơn". "Cảm giác ấy là nhẹ nhõm, nhưng là kiểu nhẹ nhõm của người vừa mất thứ gì đó."
-
-**Vì sao lộ:** Nó là bản sao cảm xúc của khuôn mục 2. Cái "nhưng là Y" nghe sâu vì mơ hồ, thường không có chi tiết thật đằng sau.
-
-**Chữa:** Nếu văn bản có cảnh hoặc hành động cụ thể, dùng chúng để diễn đạt cảm giác. Nếu không, viết trực tiếp cảm giác đã có; chỉ bỏ câu khi nó không thêm ý.
-
-## 7. Dấu `;` và `-`
-
-**Trông thế nào:** Dấu chấm phẩy và gạch ngang dùng làm dấu ngắt ý xuất hiện dày, nhất là khi chúng chèn giữa câu để thêm ý phụ. Không tính dấu trong mã, đường dẫn, thuật ngữ hoặc trích dẫn.
-
-**Vì sao đáng xem:** Nếu dùng lặp lại để nối những ý có quan hệ khác nhau, dấu câu có thể làm đoạn văn đều nhịp và khó theo dõi. Một dấu dùng đúng chỗ không phải vấn đề.
-
-**Chữa:** Khi dấu câu làm quan hệ giữa các ý khó hiểu, thay bằng dấu chấm, dấu phẩy hoặc viết lại câu. Chỉ nêu số lần nếu sự lặp lại là vấn đề; xét độ dài đoạn, thể loại và giọng mẫu trước khi gợi ý sửa.
-
----
-
-## 8. Dấu hiệu bổ sung (ít chắc hơn, chỉ tính khi đi cùng các mục trên)
-
-Các mục này phổ biến nhưng cũng là thói quen của nhiều người thật, nên chỉ báo khi nhiều cái xuất hiện cùng lúc.
-
-- **Ba ý đều tăm tắp:** liệt kê đúng ba mục, ba vế có độ dài như nhau.
-- **Câu chốt đạo lý** cuối đoạn: "Suy cho cùng, ...", "Và đó chính là...", "Đôi khi, ...".
-- **Từ sáo trang trọng:** "đóng vai trò then chốt", "bức tranh toàn cảnh", "hành trình", "không chỉ... mà còn...".
-- **Tính từ cảm xúc chung chung** không có chi tiết đi kèm: "đáng kinh ngạc", "thật sự ấn tượng".
-- **Đoạn nào cũng cùng độ dài** và cùng cấu trúc: nêu ý, giải thích, ví dụ, chốt.
-- **Rào đón đều đặn:** "có thể nói rằng", "phần nào", "dường như" xuất hiện ở mọi nhận định.
-
----
-
-## Thêm dấu hiệu mới
-
-Khi người dùng nêu một dấu hiệu mới, thêm mục theo khuôn: tên, trông thế nào, vì sao lộ, ví dụ, cách chữa. Giữ phần "vì sao lộ", vì nó giúp lần sau nhận ra các biến thể mà ví dụ không nêu.
+Khi bổ sung dấu hiệu, mô tả cơ chế, tác động đến người đọc, một ví dụ và trường hợp cần giữ.

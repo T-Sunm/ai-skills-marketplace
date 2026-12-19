@@ -1,5 +1,5 @@
 {
   "name": "ai-writing-reviewer",
-  "version": "1.0.0",
-  "description": "Review and improve writing by identifying common AI-generated writing patterns."
+  "version": "2.0.0",
+  "description": "Review and revise Vietnamese prose and technical tutorials for natural phrasing, coherence and evidence-based claims while preserving author voice."
 }

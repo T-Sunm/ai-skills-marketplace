@@ -8,7 +8,7 @@
     {
       "name": "ai-writing-reviewer",
       "source": "./plugins/ai-writing-reviewer",
-      "description": "Review and improve AI-generated writing."
+      "description": "Review and revise Vietnamese prose and technical tutorials for natural phrasing, coherence and evidence-based claims while preserving author voice."
     },
     {
       "name": "tutorial-formatting",

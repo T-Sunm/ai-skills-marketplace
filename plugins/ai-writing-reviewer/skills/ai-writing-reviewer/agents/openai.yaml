@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Writing Reviewer"
+  short_description: "Rà văn tiếng Việt và tutorial theo giọng tác giả"
+  default_prompt: "Dùng $ai-writing-reviewer để rà độ tự nhiên, mạch ý và độ chính xác của đoạn này."

@@ -1,0 +1,5 @@
+{
+  "name": "tutorial-formatting",
+  "version": "1.0.0",
+  "description": "Format Vietnamese technical tutorials in Markdown and LaTeX, including bilingual terminology, infoboxes, code and tables."
+}

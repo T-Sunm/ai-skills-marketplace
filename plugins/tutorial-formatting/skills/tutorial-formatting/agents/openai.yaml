@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tutorial Formatting"
+  short_description: "Chuẩn hóa định dạng tutorial kỹ thuật tiếng Việt"
+  default_prompt: "Dùng $tutorial-formatting để rà định dạng và thuật ngữ của tutorial này."

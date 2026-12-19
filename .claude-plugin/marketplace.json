@@ -9,6 +9,11 @@
       "name": "ai-writing-reviewer",
       "source": "./plugins/ai-writing-reviewer",
       "description": "Review and improve AI-generated writing."
+    },
+    {
+      "name": "tutorial-formatting",
+      "source": "./plugins/tutorial-formatting",
+      "description": "Format Vietnamese technical tutorials in Markdown and LaTeX, including bilingual terminology, infoboxes, code and tables."
     }
   ]
 }

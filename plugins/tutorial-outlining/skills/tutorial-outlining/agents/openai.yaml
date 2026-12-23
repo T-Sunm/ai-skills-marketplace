@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tutorial Outlining"
+  short_description: "Thiết kế và rà soát dàn ý tutorial kỹ thuật"
+  default_prompt: "Dùng $tutorial-outlining để rà dàn ý và kiểm tra thứ tự thực hành."

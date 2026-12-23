@@ -15,3 +15,9 @@ Tìm trong phần trước của cùng đơn vị đọc. Mục lục, nhãn hì
 - Về sau dùng tên đã chọn theo chức năng. Có thể nhắc lại khi chương độc lập, khi phân biệt hai khái niệm hoặc khi cần tìm đúng nhãn công cụ.
 
 Khi rà toàn bài, đối chiếu theo khái niệm, vị trí giới thiệu, tên Việt, tên Anh, viết tắt và định danh liên quan. Chỉ lập bảng thuật ngữ thành tệp nếu được yêu cầu.
+
+## Chọn từ theo thao tác
+
+Trong bài thực hành, “kiểm tra phiên bản mô hình” phù hợp khi thử đầu vào và đối chiếu dự đoán. Giữ “kiểm định” trong kiểm định giả thuyết thống kê. Với Model Promotion, mô tả hành động “đưa phiên bản vào sử dụng” nếu đúng với quy trình, tránh hàm ý phải tạo phiên bản mới.
+
+Ưu tiên “làm việc nhóm” cho Team Collaboration và “truy vết nguồn gốc mô hình” khi hướng dẫn lần theo Model Lineage. Giữ cách gọi tác giả đã chọn như “MLflow Model Format và Model Flavors”. Rà cả đoạn dẫn, ví dụ và kết quả học tập sau khi đổi thuật ngữ.

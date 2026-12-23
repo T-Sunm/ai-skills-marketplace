@@ -14,6 +14,11 @@
       "name": "tutorial-formatting",
       "source": "./plugins/tutorial-formatting",
       "description": "Format Vietnamese technical tutorials in Markdown and LaTeX, including bilingual terminology, infoboxes, code and tables."
+    },
+    {
+      "name": "tutorial-outlining",
+      "source": "./plugins/tutorial-outlining",
+      "description": "Design and review technical tutorial outlines, learning sequences, topic boundaries and repository-based exercises."
     }
   ]
 }

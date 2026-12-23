@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tutorial-outlining",
+  "version": "1.0.0",
+  "description": "Design and review technical tutorial outlines, learning sequences, topic boundaries and repository-based exercises."
+}
